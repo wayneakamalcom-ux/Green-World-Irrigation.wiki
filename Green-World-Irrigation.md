@@ -1,7 +1,7 @@
 <body style="background-color: #333333;"></body>
 
-<img class="start" src="green.jpg" width="355px" height="215px">
-<img src="profile.jpg" class="profile">
+![IMG-20250818-WA0032](https://github.com/user-attachments/assets/8c7fde59-d2aa-4e7c-9d54-7a331aa828dc)
+
 
 <h3 style="text-align: right;">Follow us on <br>Facebook</h3>
 
